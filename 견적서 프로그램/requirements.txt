@@ -1,0 +1,6 @@
+streamlit>=1.68,<2
+pandas>=3.1,<4
+openpyxl>=3.1.5,<4
+python-calamine>=0.6,<1
+xlsxwriter>=3.2,<4
+filelock>=3.20,<5
